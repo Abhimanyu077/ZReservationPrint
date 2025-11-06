@@ -1,0 +1,17 @@
+<mvc:View controllerName="zreservationprint.controller.FirstScreen"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m" xmlns:F="sap.ui.layout.form" xmlns:C="sap.ui.core" xmlns:Tab="sap.ui.table">
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <F:SimpleForm id="idFirstScreens2SimpleForm" layout="ResponsiveGridLayout" columnsL="2" columnsXL="2" columnsM="2" editable="true">
+                <F:content>
+                    <Label id="idFirstScreensReservationNumberLabel" text="Reservation Number" />
+                    <Input id="idFirstScreensReservationNumberInput" editable="true"/>
+                    <Label/>
+                    <Button id="idFirstScreensPrintButton" type="Emphasized" icon="sap-icon://print" press="onPrintButtonPress" text="Print" />
+                    <C:Title id="idFirstScreenscore4Title"/>
+                </F:content>
+            </F:SimpleForm>
+        </content>
+    </Page>
+</mvc:View>

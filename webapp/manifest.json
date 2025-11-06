@@ -1,0 +1,112 @@
+{
+  "_version": "1.65.0",
+  "sap.app": {
+    "id": "zreservationprint",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.17.3",
+      "toolsId": "a2e33ec1-7c5e-4d50-b4f9-0c3746b18dce"
+    },
+    "crossNavigation": {
+      "inbounds": {
+        "ZRES_PRINT_2-PrintDisplay": {
+          "semanticObject": "ZRES_PRINT_2",
+          "action": "PrintDisplay",
+          "title": "{{ZRES_PRINT_2-PrintDisplay.flpTitle}}",
+          "subTitle": "{{ZRES_PRINT_2-PrintDisplay.flpSubtitle}}",
+          "signature": {
+            "parameters": {},
+            "additionalParameters": "allowed"
+          }
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.135.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "zreservationprint.i18n.i18n"
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "zreservationprint.view",
+        "async": true,
+        "viewPath": "zreservationprint.view"
+      },
+      "routes": [
+        {
+          "name": "RouteFirstScreen",
+          "pattern": ":?query:",
+          "target": [
+            "TargetFirstScreen"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetFirstScreen": {
+          "id": "FirstScreen",
+          "name": "FirstScreen"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "zreservationprint.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}
